@@ -5,7 +5,11 @@ authors = [
     { name = "Yann Aguettaz" }
 ]
 dependencies = [
-    "requests"
+    "requests",
+    "networkx",
+    "heapdict",
+    "z3",
+    "sympy"
 ]
 
 [build-system]
